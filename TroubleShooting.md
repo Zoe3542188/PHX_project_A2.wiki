@@ -3,5 +3,5 @@ TroubleShooting for our project
 1. bundling failed: Error: Unable to resolve module /../react-transform-hmr/ lib/ index.js
 check these two solutions:
 - [facebook/react-native#21530 ](https://github.com/facebook/react-native/issues/21530#issuecomment-427577349)
-- [facebook/react-native#17685](https://github.com/facebook/react-native/issues/17685)
+- [facebook/react-native#17685](https://github.com/facebook/react-native/issues/17685#issuecomment-394353753)
 ***
