@@ -1,0 +1,5 @@
+1. [Official document](https://facebook.github.io/react-native/docs/tutorial)
+2. Background research [side-by-side comparison between Swift and ReactNative](https://www.simform.com/react-native-vs-swift-ios-application-development/)
+3. React-Native-Fetch [examples](https://appdividend.com/2018/03/25/react-native-fetch-example-tutorial/)
+4. React-Native-Navigation [youtube tutorial](https://www.youtube.com/watch?v=osMg869VwFY)
+5. Rest api [Handbook](https://developer.wordpress.org/rest-api/)
