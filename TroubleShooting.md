@@ -7,3 +7,6 @@ check these two solutions:
 ***
 2. ":CFBundleIdentifier", Does Not Exist
 - do `react-native upgrade` before `react-native run-ios`
+***
+3. For react-native after 5.7.0, when doing `react-native-git-upgrade`:Error: Couldn't find preset "module:metro-react-native-babel-preset"
+- [modify .babelrc](https://github.com/facebook/react-native/issues/21241#issuecomment-427249878)
