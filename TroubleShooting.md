@@ -5,3 +5,5 @@ check these two solutions:
 - [facebook/react-native#21530 ](https://github.com/facebook/react-native/issues/21530#issuecomment-427577349)
 - [facebook/react-native#17685](https://github.com/facebook/react-native/issues/17685#issuecomment-394353753)
 ***
+2. ":CFBundleIdentifier", Does Not Exist
+- do `react-native upgrade` before `react-native run-ios`
